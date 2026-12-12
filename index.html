@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stooly — Free AI Gut Health Tracking</title>
-    <meta name="description" content="AI gut health tracking. Free. Private. Instant. Snap a photo, get your gut health score in seconds. Track patterns over time. No hardware, no subscription — just your phone.">
-    <meta name="theme-color" content="#f6fbfa">
+    <meta name="description" content="Keep a stool diary on your iPhone with photo scans or manual entries. Follow your gut health score over time and share your history with your doctor.">
+    <meta name="theme-color" content="#cdf2f8">
     <link rel="canonical" href="https://stooly.app">
     <!-- Open Graph -->
     <meta property="og:title" content="Stooly — Free AI Gut Health Tracking">
-    <meta property="og:description" content="AI gut health tracking. Free. Private. Instant. Snap a photo, get your gut health score in seconds. No hardware, no subscription — just your phone.">
+    <meta property="og:description" content="Keep a stool diary on your iPhone with photo scans or manual entries. Follow your gut health score over time and share your history with your doctor.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://stooly.app">
-    <meta property="og:image" content="https://stooly.app/og-card-v6.png">
+    <meta property="og:image" content="https://stooly.app/og-card-v7.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Stooly — Free AI-powered gut health scoring.">
@@ -21,8 +21,8 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Stooly — Free AI Gut Health Tracking">
-    <meta name="twitter:description" content="AI gut health tracking. Free. Private. Instant. No hardware, no subscription — just your phone.">
-    <meta name="twitter:image" content="https://stooly.app/og-card-v6.png">
+    <meta name="twitter:description" content="Keep a stool diary on your iPhone with photo scans or manual entries. Follow your gut health score over time and share your history with your doctor.">
+    <meta name="twitter:image" content="https://stooly.app/og-card-v7.png">
     <!-- Fonts -->
     <link rel="stylesheet" href="utilities.css">
     <link rel="stylesheet" href="style.css">
@@ -63,7 +63,7 @@
     }
     </script>
 </head>
-<body class="bg-surface text-on-surface overflow-x-hidden">
+<body class="home bg-surface text-on-surface overflow-x-hidden">
 
     <!-- ════════════════════════════════════════════════════════
          NAVIGATION
@@ -80,7 +80,7 @@
                 <a href="#faq" class="font-serif tracking-tight text-[17px] text-on-surface/50 hover:text-on-surface transition-colors duration-200">FAQ</a>
             </div>
             <a href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" class="hidden md:inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-2.5 rounded-sm font-label text-sm tracking-[0.15em] uppercase hover:bg-primary-dark transition-colors duration-200" target="_blank" rel="noopener">
-                Download
+                App Store &#8599;
             </a>
             <button class="mobile-toggle md:hidden" id="mobileToggle" aria-label="Menu">
                 <span></span>
@@ -105,362 +105,61 @@
     <!-- ════════════════════════════════════════════════════════
          HERO
          ════════════════════════════════════════════════════════ -->
+    <main>
     <section class="intro">
         <div class="spread">
-          <div class="intro-copy">
-            <h1>
-                AI gut health tracking.<br>
-                <span>Free. Private. Instant.</span>
-            </h1>
-            <p>
-                Snap a photo. Get your gut health score and personalized insights in seconds. See how your diet, sleep, and habits shape your gut health over time. No hardware, no subscription. 100% free.
-            </p>
-            <a href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" class="inline-flex items-center gap-3 bg-primary text-on-primary px-10 py-4 rounded-sm font-label text-sm tracking-[0.2em] uppercase hover:bg-primary-dark transition-all duration-200 editorial-shadow anim-fade-up delay-4" target="_blank" rel="noopener">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                Download Free on the App Store
-            </a>
-          </div>
-          <img class="handset" src="images/today.webp" fetchpriority="high" width="840" height="1825" alt="Stooly dashboard with weekly log and a gut health score of 82">
+            <div class="intro-copy">
+                <h1>A poop diary<br>for iPhone.</h1>
+                <p>Take a photo or use Quick Log to record a bathroom visit. See how often you go and how your gut health score changes over time.</p>
+                <a class="store-link" href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg> Download free on the App Store</a>
+            </div>
+            <figure class="viewer">
+                <div class="screens">
+                    <img src="images/today.webp" alt="Dashboard showing a gut health score of 82 out of 100" fetchpriority="high">
+                    <img src="images/result.webp" alt="A saved scan classified as Bristol Type 4" hidden>
+                    <img src="images/trends.webp" alt="Weekly insights and a 30-day score chart" hidden>
+                </div>
+                <figcaption>
+                    <div role="group" aria-label="App preview">
+                        <button aria-pressed="true">Today</button>
+                        <button aria-pressed="false">Scan result</button>
+                        <button aria-pressed="false">Trends</button>
+                    </div>
+                    <p aria-live="polite">Alex scored 82 today. The weekly average is up 8 points.</p>
+                </figcaption>
+            </figure>
         </div>
     </section>
-
-
-    <!-- ════════════════════════════════════════════════════════
-         SCORING — Asymmetric Editorial Grid
-         ════════════════════════════════════════════════════════ -->
-    <section class="py-28 md:py-36 px-6 md:px-24 bg-surface" id="features">
-        <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-            <div class="demo score">
-                <img class="handset" src="images/result.webp" loading="lazy" alt="Stooly scan results">
-            </div>
-            <div class="md:col-span-4 md:col-start-9 scroll-reveal">
-                <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">The Score</span>
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif mb-8 leading-tight">A Score That Actually Means Something</h2>
-                <p class="text-on-surface-variant leading-relaxed text-lg font-light mb-6">
-                    Gut health is measurable. Your 0-100 Gut Health Score evaluates form, consistency, frequency, and irregularity. See the real impact of how you eat, sleep, train, and live.
-                </p>
-                <p class="text-on-surface-variant leading-relaxed text-lg font-light">
-                    No manual logging. No forms. One photo, one score.
-                </p>
-                <div class="mt-10">
-                    <a href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" class="font-label text-xs tracking-[0.2em] uppercase text-primary hover:text-primary-dark transition-colors border-b border-primary pb-1" target="_blank" rel="noopener">Get Your Score &rarr;</a>
-                </div>
-            </div>
+    <section id="features" class="record">
+        <div class="record-inner">
+            <h2>What Stooly tracks</h2>
+            <p>Stooly uses AI to assess stool shape and consistency from a photo. Your score combines those observations with how often you go and any unusual changes. The dashboard shows how many points each part contributes.</p>
+        </div>
+        <dl><div><dt>Form</dt><dd>Stooly matches the shape in your photo to one of the seven types on the Bristol Stool Scale.</dd></div>
+            <div><dt>Color</dt><dd>Your log records color alongside each scan so you can look back at changes before a doctor’s visit.</dd></div>
+            <div><dt>Consistency</dt><dd>The scan also looks at texture, including how firmly the stool holds together.</dd></div>
+            <div><dt>Timing</dt><dd>Check how often you go, what time of day you usually go and how long it’s been between entries.</dd></div>
+            <div><dt>Daily habits</dt><dd>Compare changes in your score with changes in your diet, sleep, exercise, hydration, stress or travel.</dd></div>
+            <div><dt>Personal patterns</dt><dd>Stooly uses your previous entries as a baseline to flag changes in your routine.</dd></div></dl>
+    </section>
+    <section class="notes">
+        <div id="how-it-works">
+            <h2>How a scan works</h2>
+            <p>Take a photo in Stooly. In about ten seconds, you’ll see a result like Type 4, which means smooth and soft. The number describes the shape on the Bristol Stool Scale. It’s separate from your score.</p>
+            <p id="trends">As you add entries, you can compare your score across weeks, months and years. You can also share your history with your doctor.</p>
+            <a href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" target="_blank" rel="noopener">Get Stooly for iPhone &rarr;</a>
+        </div>
+        <div>
+            <h2>What happens to my photo?</h2>
+            <p>Photos are analyzed instantly and discarded immediately — they are never stored on our servers. Only the health insights from your analysis are saved, so you can track trends over time. Your data is never sold. It is never shared with third parties. And you can delete everything at any time.</p>
+            <a href="/privacy.html">Privacy policy &rarr;</a>
         </div>
     </section>
-
-    <!-- ════════════════════════════════════════════════════════
-         TRENDS — Reversed Asymmetric Grid
-         ════════════════════════════════════════════════════════ -->
-    <section class="py-28 md:py-36 px-6 md:px-24 bg-surface-container-low" id="trends">
-        <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-4 md:order-1 order-2 scroll-reveal">
-                <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">The Rhythm</span>
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif mb-8 leading-tight">One scan is interesting. A trend is powerful.</h2>
-                <p class="text-on-surface-variant leading-relaxed text-lg font-light mb-8">
-                    Stooly analyzes your gut health over time to highlight meaningful shifts, reveal correlations, and surface patterns across diet, sleep, and daily habits.
-                </p>
-                <div class="space-y-4">
-                    <div class="flex items-start gap-3">
-                        <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-                        <span class="text-on-surface-variant text-sm leading-relaxed">Visualize gut health over weeks, months, and years</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-                        <span class="text-on-surface-variant text-sm leading-relaxed">Identify patterns tied to food, hydration, and sleep</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-                        <span class="text-on-surface-variant text-sm leading-relaxed">See unusual deviations from your baseline</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-                        <span class="text-on-surface-variant text-sm leading-relaxed">Advanced analytics &amp; insights, presented clearly</span>
-                    </div>
-                </div>
-            </div>
-            <div class="demo rhythm md:order-2">
-                <img class="handset" src="images/trends.webp" loading="lazy" alt="Stooly trends and weekly insights">
-            </div>
-        </div>
-    </section>
-
-    <!-- ════════════════════════════════════════════════════════
-         DEEP TRACKING — What We Analyze
-         ════════════════════════════════════════════════════════ -->
-    <section class="py-28 md:py-36 px-6 md:px-24 bg-surface border-y border-outline-variant/20">
-        <div class="max-w-[1440px] mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-16 md:gap-24 mb-10">
-                <div class="md:col-span-5 scroll-reveal">
-                    <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">The Data</span>
-                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif leading-tight mb-8">Every scan captures more than you think.</h2>
-                    <p class="text-on-surface-variant leading-relaxed text-lg font-light">
-                        A single photo feeds our AI engine dozens of clinical signals. Stooly doesn't just classify — it builds a living profile of your digestive health, scan after scan, week after week.
-                    </p>
-                </div>
-                <div class="md:col-span-7 md:col-start-6 hidden md:flex items-center justify-center scroll-reveal">
-                    <svg class="w-full" viewBox="0 0 580 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <!-- Grid dots -->
-                        <pattern id="gridDots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
-                            <circle cx="10" cy="10" r="0.5" fill="#3D7A8A" opacity="0.3"/>
-                        </pattern>
-                        <rect width="580" height="400" fill="url(#gridDots)"/>
-
-                        <!-- ═══ INPUT NODE (left) ═══ -->
-                        <circle cx="52" cy="200" r="26" stroke="#3D7A8A" stroke-width="1.2" fill="none" opacity="0.75"/>
-                        <circle cx="52" cy="200" r="18" fill="#3D7A8A" opacity="0.12"/>
-                        <rect x="43" y="194" width="18" height="13" rx="2" stroke="#3D7A8A" stroke-width="1.2" fill="none" opacity="0.85"/>
-                        <circle cx="52" cy="200" r="3.5" stroke="#3D7A8A" stroke-width="1" fill="none" opacity="0.85"/>
-                        <text x="52" y="242" text-anchor="middle" font-family="Inter" font-size="8" font-weight="600" letter-spacing="0.18em" fill="#3D7A8A" opacity="0.9">INPUT</text>
-
-                        <!-- ═══ SIGNAL BRANCHES (input → nodes) ═══ -->
-                        <path d="M78 200 C108 200, 115 65, 150 65" stroke="#3D7A8A" stroke-width="1" opacity="0.55"/>
-                        <path d="M78 200 C108 200, 115 132, 150 132" stroke="#3D7A8A" stroke-width="1" opacity="0.55"/>
-                        <path d="M78 200 C100 200, 110 200, 150 200" stroke="#3D7A8A" stroke-width="1" opacity="0.65"/>
-                        <path d="M78 200 C108 200, 115 268, 150 268" stroke="#3D7A8A" stroke-width="1" opacity="0.55"/>
-                        <path d="M78 200 C108 200, 115 335, 150 335" stroke="#3D7A8A" stroke-width="1" opacity="0.55"/>
-
-                        <!-- ═══ SIGNAL NODES (column 1) ═══ -->
-                        <circle cx="160" cy="65" r="7" fill="#3D7A8A" opacity="0.3"/><circle cx="160" cy="65" r="3" fill="#3D7A8A" opacity="0.75"/>
-                        <text x="176" y="62" font-family="Inter" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#3D7A8A" opacity="1">FORM</text>
-                        <text x="176" y="74" font-family="Inter" font-size="7" font-weight="300" fill="#1b1c19" opacity="0.65">Bristol 1–7</text>
-
-                        <circle cx="160" cy="132" r="7" fill="#3D7A8A" opacity="0.3"/><circle cx="160" cy="132" r="3" fill="#3D7A8A" opacity="0.75"/>
-                        <text x="176" y="129" font-family="Inter" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#3D7A8A" opacity="1">COLOR</text>
-                        <text x="176" y="141" font-family="Inter" font-size="7" font-weight="300" fill="#1b1c19" opacity="0.65">Hue &amp; deviation</text>
-
-                        <circle cx="160" cy="200" r="7" fill="#3D7A8A" opacity="0.4"/><circle cx="160" cy="200" r="3" fill="#3D7A8A" opacity="0.8"/>
-                        <text x="176" y="197" font-family="Inter" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#3D7A8A" opacity="1">TEXTURE</text>
-                        <text x="176" y="209" font-family="Inter" font-size="7" font-weight="300" fill="#1b1c19" opacity="0.65">Surface &amp; structure</text>
-
-                        <circle cx="160" cy="268" r="7" fill="#3D7A8A" opacity="0.3"/><circle cx="160" cy="268" r="3" fill="#3D7A8A" opacity="0.75"/>
-                        <text x="176" y="265" font-family="Inter" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#3D7A8A" opacity="1">RHYTHM</text>
-                        <text x="176" y="277" font-family="Inter" font-size="7" font-weight="300" fill="#1b1c19" opacity="0.65">Frequency &amp; timing</text>
-
-                        <circle cx="160" cy="335" r="7" fill="#3D7A8A" opacity="0.3"/><circle cx="160" cy="335" r="3" fill="#3D7A8A" opacity="0.75"/>
-                        <text x="176" y="332" font-family="Inter" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#3D7A8A" opacity="1">HABITS</text>
-                        <text x="176" y="344" font-family="Inter" font-size="7" font-weight="300" fill="#1b1c19" opacity="0.65">Lifestyle correlations</text>
-
-                        <!-- Cross-correlation dotted lines between nodes -->
-                        <line x1="160" y1="72" x2="160" y2="125" stroke="#3D7A8A" stroke-width="0.6" stroke-dasharray="2 3" opacity="0.35"/>
-                        <line x1="160" y1="139" x2="160" y2="193" stroke="#3D7A8A" stroke-width="0.6" stroke-dasharray="2 3" opacity="0.35"/>
-                        <line x1="160" y1="207" x2="160" y2="261" stroke="#3D7A8A" stroke-width="0.6" stroke-dasharray="2 3" opacity="0.35"/>
-                        <line x1="160" y1="275" x2="160" y2="328" stroke="#3D7A8A" stroke-width="0.6" stroke-dasharray="2 3" opacity="0.35"/>
-
-                        <!-- ═══ CONVERGENCE → ANALYSIS ENGINE ═══ -->
-                        <path d="M248 65 C280 65, 300 140, 330 160" stroke="#3D7A8A" stroke-width="1" opacity="0.5"/>
-                        <path d="M248 132 C275 132, 300 155, 330 170" stroke="#3D7A8A" stroke-width="1" opacity="0.5"/>
-                        <path d="M248 200 C280 200, 305 195, 330 192" stroke="#3D7A8A" stroke-width="1" opacity="0.6"/>
-                        <path d="M248 268 C275 268, 300 240, 330 218" stroke="#3D7A8A" stroke-width="1" opacity="0.5"/>
-                        <path d="M248 335 C280 335, 300 255, 330 230" stroke="#3D7A8A" stroke-width="1" opacity="0.5"/>
-
-                        <!-- Analysis engine box -->
-                        <rect x="328" y="140" width="108" height="110" rx="3" fill="#3D7A8A" opacity="0.08"/>
-                        <rect x="328" y="140" width="108" height="110" rx="3" stroke="#3D7A8A" stroke-width="1" fill="none" opacity="0.8"/>
-
-                        <!-- Inner matrix pattern (neural network feel) -->
-                        <circle cx="355" cy="168" r="3.5" fill="#3D7A8A" opacity="0.4"/><circle cx="382" cy="162" r="3.5" fill="#3D7A8A" opacity="0.5"/><circle cx="409" cy="170" r="3.5" fill="#3D7A8A" opacity="0.3"/>
-                        <circle cx="350" cy="195" r="4" fill="#3D7A8A" opacity="0.55"/><circle cx="382" cy="192" r="4.5" fill="#3D7A8A" opacity="0.8"/><circle cx="414" cy="195" r="3.5" fill="#3D7A8A" opacity="0.45"/>
-                        <circle cx="358" cy="222" r="3.5" fill="#3D7A8A" opacity="0.5"/><circle cx="382" cy="218" r="3.5" fill="#3D7A8A" opacity="0.45"/><circle cx="406" cy="224" r="3.5" fill="#3D7A8A" opacity="0.4"/>
-
-                        <!-- Internal connections (matrix wiring) -->
-                        <line x1="358" y1="168" x2="379" y2="162" stroke="#3D7A8A" stroke-width="0.6" opacity="0.4"/>
-                        <line x1="385" y1="162" x2="406" y2="170" stroke="#3D7A8A" stroke-width="0.6" opacity="0.5"/>
-                        <line x1="355" y1="171" x2="347" y2="192" stroke="#3D7A8A" stroke-width="0.6" opacity="0.5"/>
-                        <line x1="382" y1="165" x2="382" y2="188" stroke="#3D7A8A" stroke-width="0.6" opacity="0.4"/>
-                        <line x1="409" y1="173" x2="417" y2="192" stroke="#3D7A8A" stroke-width="0.6" opacity="0.5"/>
-                        <line x1="353" y1="198" x2="379" y2="192" stroke="#3D7A8A" stroke-width="0.6" opacity="0.4"/>
-                        <line x1="386" y1="196" x2="414" y2="198" stroke="#3D7A8A" stroke-width="0.6" opacity="0.4"/>
-                        <line x1="350" y1="198" x2="355" y2="219" stroke="#3D7A8A" stroke-width="0.6" opacity="0.5"/>
-                        <line x1="382" y1="196" x2="382" y2="215" stroke="#3D7A8A" stroke-width="0.6" opacity="0.4"/>
-                        <line x1="414" y1="198" x2="409" y2="221" stroke="#3D7A8A" stroke-width="0.6" opacity="0.5"/>
-                        <!-- Diagonal cross-connections -->
-                        <line x1="355" y1="171" x2="382" y2="188" stroke="#3D7A8A" stroke-width="0.5" opacity="0.28"/>
-                        <line x1="409" y1="173" x2="382" y2="188" stroke="#3D7A8A" stroke-width="0.5" opacity="0.28"/>
-                        <line x1="350" y1="198" x2="382" y2="215" stroke="#3D7A8A" stroke-width="0.5" opacity="0.28"/>
-                        <line x1="414" y1="198" x2="382" y2="215" stroke="#3D7A8A" stroke-width="0.5" opacity="0.28"/>
-
-                        <text x="382" y="156" text-anchor="middle" font-family="Inter" font-size="6" font-weight="600" letter-spacing="0.2em" fill="#3D7A8A" opacity="0.8">AI ENGINE</text>
-                        <text x="382" y="240" text-anchor="middle" font-family="Inter" font-size="5.5" font-weight="400" letter-spacing="0.1em" fill="#3D7A8A" opacity="0.8">MULTI-SIGNAL ANALYSIS</text>
-
-                        <!-- ═══ OUTPUT BRANCHES ═══ -->
-                        <path d="M436 175 C455 175, 465 120, 490 120" stroke="#3D7A8A" stroke-width="1" opacity="0.55"/>
-                        <path d="M436 215 C455 215, 465 280, 490 280" stroke="#3D7A8A" stroke-width="1" opacity="0.55"/>
-
-                        <!-- ═══ OUTPUT: SCORE (top right) ═══ -->
-                        <circle cx="520" cy="120" r="36" stroke="#3D7A8A" stroke-width="1.2" fill="none" opacity="0.3"/>
-                        <circle cx="520" cy="120" r="28" stroke="#3D7A8A" stroke-width="2.5" fill="none" opacity="0.2"/>
-                        <circle cx="520" cy="120" r="28" stroke="#3D7A8A" stroke-width="2.5" fill="none" opacity="0.75" stroke-dasharray="163" stroke-dashoffset="14" transform="rotate(-90 520 120)" stroke-linecap="round"/>
-                        <text x="520" y="117" text-anchor="middle" font-family="Noto Serif" font-size="20" font-weight="700" fill="#3D7A8A" opacity="0.9">94</text>
-                        <text x="520" y="131" text-anchor="middle" font-family="Inter" font-size="5.5" font-weight="500" letter-spacing="0.12em" fill="#3D7A8A" opacity="0.7">GUT SCORE</text>
-                        <text x="520" y="170" text-anchor="middle" font-family="Inter" font-size="7.5" font-weight="600" letter-spacing="0.15em" fill="#3D7A8A" opacity="0.85">0–100 SCORE</text>
-
-                        <!-- ═══ OUTPUT: INSIGHTS (bottom right) ═══ -->
-                        <rect x="490" y="258" width="60" height="44" rx="2" fill="#3D7A8A" opacity="0.1"/>
-                        <rect x="490" y="258" width="60" height="44" rx="2" stroke="#3D7A8A" stroke-width="1" fill="none" opacity="0.55"/>
-                        <line x1="498" y1="270" x2="542" y2="270" stroke="#3D7A8A" stroke-width="1.2" opacity="0.38"/>
-                        <line x1="498" y1="278" x2="535" y2="278" stroke="#3D7A8A" stroke-width="1.2" opacity="0.3"/>
-                        <line x1="498" y1="286" x2="538" y2="286" stroke="#3D7A8A" stroke-width="1.2" opacity="0.38"/>
-                        <line x1="498" y1="294" x2="528" y2="294" stroke="#3D7A8A" stroke-width="1.2" opacity="0.25"/>
-                        <text x="520" y="318" text-anchor="middle" font-family="Inter" font-size="7.5" font-weight="600" letter-spacing="0.15em" fill="#3D7A8A" opacity="0.85">INSIGHTS</text>
-
-                    </svg>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-outline-variant/20">
-                <!-- Stool Form -->
-                <div class="bg-surface p-8 md:p-10 scroll-reveal">
-                    <div class="flex items-center gap-3 mb-5">
-                        <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                        <span class="font-label text-xs tracking-[0.2em] uppercase text-primary font-semibold">Stool Form</span>
-                    </div>
-                    <p class="text-on-surface font-serif text-lg mb-2">Bristol Scale Types 1–7</p>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Automatic classification across the full Bristol Stool Scale. No charts to memorize, no manual selection — our AI reads form and structure instantly.</p>
-                </div>
-
-                <!-- Color Analysis -->
-                <div class="bg-surface p-8 md:p-10 scroll-reveal">
-                    <div class="flex items-center gap-3 mb-5">
-                        <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-                        <span class="font-label text-xs tracking-[0.2em] uppercase text-primary font-semibold">Color Analysis</span>
-                    </div>
-                    <p class="text-on-surface font-serif text-lg mb-2">Chromatic health signals</p>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Color carries clinical meaning. Stooly evaluates hue and shade to track changes over time and surface deviations worth noting — giving you data to bring to your doctor, not guesses.</p>
-                </div>
-
-                <!-- Consistency -->
-                <div class="bg-surface p-8 md:p-10 scroll-reveal">
-                    <div class="flex items-center gap-3 mb-5">
-                        <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg>
-                        <span class="font-label text-xs tracking-[0.2em] uppercase text-primary font-semibold">Consistency</span>
-                    </div>
-                    <p class="text-on-surface font-serif text-lg mb-2">Texture &amp; composition</p>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Beyond form type, our model evaluates surface characteristics, cohesion, and structural integrity — the subtle details that distinguish a healthy gut from one under stress.</p>
-                </div>
-
-                <!-- Frequency & Timing -->
-                <div class="bg-surface p-8 md:p-10 scroll-reveal">
-                    <div class="flex items-center gap-3 mb-5">
-                        <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                        <span class="font-label text-xs tracking-[0.2em] uppercase text-primary font-semibold">Frequency &amp; Timing</span>
-                    </div>
-                    <p class="text-on-surface font-serif text-lg mb-2">Rhythm &amp; regularity</p>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">How often and when matters. Stooly tracks daily, weekly, and monthly frequency alongside time-of-day patterns and intervals between scans. Your gut runs on a clock — Stooly learns its rhythm.</p>
-                </div>
-
-                <!-- Habit Correlations -->
-                <div class="bg-surface p-8 md:p-10 scroll-reveal">
-                    <div class="flex items-center gap-3 mb-5">
-                        <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M11 18H8a2 2 0 0 1-2-2V9"/></svg>
-                        <span class="font-label text-xs tracking-[0.2em] uppercase text-primary font-semibold">Habit Correlations</span>
-                    </div>
-                    <p class="text-on-surface font-serif text-lg mb-2">Connect the dots between gut and lifestyle</p>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Stooly surfaces links between your gut health score and your daily habits — diet changes, sleep quality, exercise, hydration, stress, and travel. See what actually moves the needle.</p>
-                </div>
-
-                <!-- Personalized Insights -->
-                <div class="bg-surface p-8 md:p-10 scroll-reveal">
-                    <div class="flex items-center gap-3 mb-5">
-                        <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                        <span class="font-label text-xs tracking-[0.2em] uppercase text-primary font-semibold">Personalized Insights</span>
-                    </div>
-                    <p class="text-on-surface font-serif text-lg mb-2">Intelligence that learns you</p>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Not generic advice — insights calibrated to your personal baseline. Stooly learns what's normal for you, so when something changes, you know it matters.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ════════════════════════════════════════════════════════
-         SCIENCE — Wide Grid with Floating Quote
-         ════════════════════════════════════════════════════════ -->
-    <section class="py-28 md:py-36 px-6 md:px-24 bg-surface">
-        <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-8 overflow-hidden relative scroll-reveal">
-                <img src="images/kitchen-chopping.jpg" alt="Precision and care in the kitchen" class="w-full h-[400px] md:h-[580px] object-cover editorial-shadow">
-            </div>
-            <div class="md:col-span-4 md:pl-8 scroll-reveal">
-                <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">The Standard</span>
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif mb-8 leading-tight">Grounded in the Bristol Stool Scale</h2>
-                <p class="text-on-surface-variant leading-relaxed text-lg font-light">
-                    Stooly's AI is built on the Bristol Stool Scale — the same standardized classification system gastroenterologists use worldwide. Our scoring model combines established clinical research with modern computer vision to analyze stool form, consistency, and color with clinical-grade accuracy.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ════════════════════════════════════════════════════════
-         PRIVACY — Lifestyle + Card Overlay
-         ════════════════════════════════════════════════════════ -->
-    <section class="py-28 md:py-44 px-6 md:px-12 bg-surface-container-low">
-        <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-center">
-            <div class="order-2 md:order-1 scroll-reveal">
-                <img src="images/lemon-water.jpg" alt="Mindful morning ritual" class="w-full aspect-[4/5] object-cover editorial-shadow">
-            </div>
-            <div class="order-1 md:order-2 scroll-reveal">
-                <div class="bg-surface-container-lowest p-10 md:p-14 editorial-shadow max-w-md md:ml-auto">
-                    <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">Your Privacy</span>
-                    <h3 class="text-3xl md:text-4xl font-serif mb-6 leading-tight">Your most personal data, handled with care.</h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-8">
-                        Photos are analyzed instantly and discarded immediately — they are never stored on our servers. Only the health insights from your analysis are saved, so you can track trends over time. Your data is never sold. It is never shared with third parties. And you can delete everything at any time.
-                    </p>
-                    <div class="h-px w-12 bg-primary/30 mb-6"></div>
-                    <p class="font-serif italic text-primary text-sm">Your gut health data. Your control.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ════════════════════════════════════════════════════════
-         HOW IT WORKS
-         ════════════════════════════════════════════════════════ -->
-    <section class="py-28 md:py-36 px-6 md:px-24 bg-surface" id="how-it-works">
-        <div class="max-w-[1440px] mx-auto">
-            <div class="text-center mb-20 scroll-reveal">
-                <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-4 block">The Process</span>
-                <h2 class="text-3xl md:text-5xl font-serif leading-tight">Three Steps. Ten Seconds.</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-16">
-                <div class="text-center scroll-reveal">
-                    <span class="font-serif text-6xl md:text-7xl font-bold text-primary/15 block mb-6">01</span>
-                    <h3 class="font-serif text-2xl mb-4">Snap</h3>
-                    <p class="text-on-surface-variant leading-relaxed font-light max-w-xs mx-auto">
-                        Take a photo. That's it. No forms, no manual logging, no Bristol Scale charts to study. One tap.
-                    </p>
-                </div>
-                <div class="text-center scroll-reveal">
-                    <span class="font-serif text-6xl md:text-7xl font-bold text-primary/15 block mb-6">02</span>
-                    <h3 class="font-serif text-2xl mb-4">Analyze</h3>
-                    <p class="text-on-surface-variant leading-relaxed font-light max-w-xs mx-auto">
-                        Advanced AI evaluates stool appearance, calculates your Gut Health Score, and compares it to your personal trends.
-                    </p>
-                </div>
-                <div class="text-center scroll-reveal">
-                    <span class="font-serif text-6xl md:text-7xl font-bold text-primary/15 block mb-6">03</span>
-                    <h3 class="font-serif text-2xl mb-4">Track</h3>
-                    <p class="text-on-surface-variant leading-relaxed font-light max-w-xs mx-auto">
-                        Monitor your score, identify trends, understand patterns, and stay informed about meaningful changes in your digestive health.
-                    </p>
-                </div>
-            </div>
-            <div class="text-center mt-16 scroll-reveal">
-                <a href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" class="inline-flex items-center gap-3 bg-primary text-on-primary px-10 py-4 rounded-sm font-label text-sm tracking-[0.2em] uppercase hover:bg-primary-dark transition-colors duration-200 editorial-shadow" target="_blank" rel="noopener">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                    Download on the App Store
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ════════════════════════════════════════════════════════
-         COMPARISON TABLE
-         ════════════════════════════════════════════════════════ -->
     <section class="py-28 md:py-36 px-6 md:px-24 border-y border-outline-variant/20 bg-surface-container-low" id="compare">
         <div class="max-w-[1080px] mx-auto">
             <div class="text-center mb-16 scroll-reveal">
-                <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-4 block">The Comparison</span>
-                <h2 class="text-3xl md:text-5xl font-serif leading-tight">How Stooly Compares</h2>
+
+                <h2 class="text-3xl md:text-5xl font-serif leading-tight">Stooly and Throne</h2>
             </div>
 
             <div class="overflow-x-auto scroll-reveal">
@@ -501,37 +200,37 @@
     <section class="py-28 md:py-36 px-6 md:px-24 bg-surface">
         <div class="max-w-[1440px] mx-auto">
             <div class="text-center mb-16 scroll-reveal">
-                <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-4 block">The Audience</span>
-                <h2 class="text-3xl md:text-5xl font-serif leading-tight">Who Stooly is For</h2>
+
+                <h2 class="text-3xl md:text-5xl font-serif leading-tight">When a diary helps</h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <div class="bg-surface-container-lowest p-8 md:p-10 editorial-shadow scroll-reveal">
                     <div class="w-10 h-10 flex items-center justify-center mb-6">
                         <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/></svg>
                     </div>
-                    <h3 class="font-serif text-xl mb-3">Wellness Enthusiasts</h3>
+                    <h3 class="font-serif text-xl mb-3">Changing your diet</h3>
                     <p class="text-on-surface-variant text-sm leading-relaxed font-light">Tracking how diet changes, supplements, and lifestyle shifts affect your gut health over time.</p>
                 </div>
                 <div class="bg-surface-container-lowest p-8 md:p-10 editorial-shadow scroll-reveal">
                     <div class="w-10 h-10 flex items-center justify-center mb-6">
                         <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
                     </div>
-                    <h3 class="font-serif text-xl mb-3">Managing Digestive Conditions</h3>
+                    <h3 class="font-serif text-xl mb-3">Managing digestive conditions</h3>
                     <p class="text-on-surface-variant text-sm leading-relaxed font-light">Living with IBS, IBD, or other digestive conditions and want data to share with your care team.</p>
                 </div>
                 <div class="bg-surface-container-lowest p-8 md:p-10 editorial-shadow scroll-reveal">
                     <div class="w-10 h-10 flex items-center justify-center mb-6">
                         <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M9 14l2 2 4-4"/></svg>
                     </div>
-                    <h3 class="font-serif text-xl mb-3">Doctor-Recommended</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Your doctor recommended a stool diary — Stooly makes it effortless with automated AI analysis.</p>
+                    <h3 class="font-serif text-xl mb-3">Preparing for a visit</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Bring a record of dates, times and stool types to your next appointment.</p>
                 </div>
                 <div class="bg-surface-container-lowest p-8 md:p-10 editorial-shadow scroll-reveal">
                     <div class="w-10 h-10 flex items-center justify-center mb-6">
                         <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M21 3v6h-6"/><path d="M12 7v5l3 3"/></svg>
                     </div>
-                    <h3 class="font-serif text-xl mb-3">The Quantified Self</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">You track your sleep, steps, and recovery — now close the loop on gut health. The missing metric for anyone optimizing their body with data.</p>
+                    <h3 class="font-serif text-xl mb-3">Tracking daily habits</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed font-light">Compare your bathroom routine with the sleep, activity and recovery data you already track.</p>
                 </div>
             </div>
         </div>
@@ -543,8 +242,8 @@
     <section class="py-28 md:py-36 px-6 md:px-24 bg-surface-container-low" id="faq">
         <div class="max-w-[720px] mx-auto">
             <div class="text-center mb-16 scroll-reveal">
-                <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-4 block">Questions</span>
-                <h2 class="text-3xl md:text-5xl font-serif leading-tight">Frequently Asked</h2>
+
+                <h2 class="text-3xl md:text-5xl font-serif leading-tight">Common questions</h2>
             </div>
 
             <div class="faq-list">
@@ -599,7 +298,7 @@
                         <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
                     </button>
                     <div class="faq-answer">
-                        <p>Most stool tracking apps require manual logging — you select a Bristol Scale type, enter notes, fill out forms. Stooly skips all of that. Just take a photo and our AI handles the analysis automatically. You get a gut health score, personalized insights, and trend tracking without pressing buttons or filling out charts.</p>
+                        <p>You can take a photo and let Stooly classify it, or use Quick Log to select a stool type yourself. Your entries appear together in your history.</p>
                     </div>
                 </div>
                 <div class="faq-item scroll-reveal">
@@ -629,9 +328,9 @@
          ════════════════════════════════════════════════════════ -->
     <section class="py-36 md:py-48 px-6 md:px-12 bg-on-background text-surface" id="download">
         <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-4xl md:text-6xl lg:text-7xl font-serif mb-8 leading-tight">Track your gut health for free. Starting now.</h2>
+            <h2 class="text-4xl md:text-6xl lg:text-7xl font-serif mb-8 leading-tight">Stooly for iPhone</h2>
             <p class="text-surface/60 text-lg md:text-xl font-light leading-relaxed max-w-lg mx-auto mb-14">
-                No hardware. No subscription. No ads.
+                The app is free to use, with no ads, subscription or extra hardware.
             </p>
             <div class="flex flex-col md:flex-row justify-center items-center gap-8">
                 <a href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" class="inline-flex items-center gap-3 bg-surface text-on-background px-12 py-5 rounded-sm font-label text-sm tracking-[0.2em] uppercase hover:bg-surface-dim transition-colors duration-200 w-full md:w-auto justify-center" target="_blank" rel="noopener">
@@ -645,13 +344,14 @@
     <!-- ════════════════════════════════════════════════════════
          FOOTER
          ════════════════════════════════════════════════════════ -->
+    </main>
     <footer class="w-full pt-24 pb-12 bg-surface border-t border-on-surface/5">
         <div class="flex flex-col items-center justify-center px-6 md:px-12 text-center w-full max-w-[1440px] mx-auto">
             <div class="flex items-center gap-3 mb-4">
                 <img src="logo.png" alt="Stooly" class="h-8 w-auto">
                 <span class="font-serif text-3xl italic text-on-surface">Stooly</span>
             </div>
-            <p class="text-on-surface/40 text-sm font-light mb-10 max-w-md">AI-powered gut health tracking. Free, private, and available anywhere you go.</p>
+            <p class="text-on-surface/40 text-sm font-light mb-10 max-w-md">A stool diary and gut health tracker for iPhone.</p>
             <div class="flex flex-wrap justify-center gap-8 mb-14">
                 <a href="#features" class="font-label tracking-[0.05em] text-xs uppercase text-on-surface/40 hover:text-primary transition-colors">Features</a>
                 <a href="#compare" class="font-label tracking-[0.05em] text-xs uppercase text-on-surface/40 hover:text-primary transition-colors">Compare</a>

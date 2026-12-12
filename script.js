@@ -42,3 +42,20 @@ document.querySelectorAll('.faq-question').forEach(button => {
         button.setAttribute('aria-expanded', !isOpen);
     });
 });
+
+const previews = document.querySelectorAll('.viewer button');
+const screens = document.querySelectorAll('.screens img');
+const descriptions = [
+    document.querySelector('.viewer p')?.textContent,
+    'This scan shows Type 4 on the Bristol Stool Scale. The entry also records the color and texture.',
+    'The 30-day chart shows how Alex’s score changed from one day to the next.'
+];
+
+function showScreen(index) {
+    previews.forEach((button, i) => {
+        button.setAttribute('aria-pressed', String(i === index));
+        screens[i].hidden = i !== index;
+    });
+    document.querySelector('.viewer p').textContent = descriptions[index];
+}
+previews.forEach((button, index) => button.addEventListener('click', () => showScreen(index)));
