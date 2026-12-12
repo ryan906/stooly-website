@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stooly — Free AI Gut Health Tracking</title>
     <meta name="description" content="AI gut health tracking. Free. Private. Instant. Snap a photo, get your gut health score in seconds. Track patterns over time. No hardware, no subscription — just your phone.">
-    <meta name="theme-color" content="#3D7A8A">
+    <meta name="theme-color" content="#f6fbfa">
     <link rel="canonical" href="https://stooly.app">
     <!-- Open Graph -->
     <meta property="og:title" content="Stooly — Free AI Gut Health Tracking">
     <meta property="og:description" content="AI gut health tracking. Free. Private. Instant. Snap a photo, get your gut health score in seconds. No hardware, no subscription — just your phone.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://stooly.app">
-    <meta property="og:image" content="https://stooly.app/og-card-v5.png">
+    <meta property="og:image" content="https://stooly.app/og-card-v6.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Stooly — Free AI-powered gut health scoring.">
@@ -22,54 +22,9 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Stooly — Free AI Gut Health Tracking">
     <meta name="twitter:description" content="AI gut health tracking. Free. Private. Instant. No hardware, no subscription — just your phone.">
-    <meta name="twitter:image" content="https://stooly.app/og-card-v5.png">
+    <meta name="twitter:image" content="https://stooly.app/og-card-v6.png">
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <script>
-    tailwind.config = {
-        theme: {
-            extend: {
-                colors: {
-                    "primary": "#3D7A8A",
-                    "primary-dark": "#2E6472",
-                    "primary-container": "#d0e4ea",
-                    "on-primary": "#ffffff",
-                    "on-background": "#1b1c19",
-                    "surface-bright": "#fbf9f4",
-                    "surface-container-high": "#eae8e3",
-                    "outline-variant": "#c4c8c1",
-                    "surface-variant": "#e4e2dd",
-                    "surface-dim": "#dbdad5",
-                    "surface-container-lowest": "#ffffff",
-                    "surface-container-low": "#f5f3ee",
-                    "surface-container-highest": "#e4e2dd",
-                    "surface-container": "#f0eee9",
-                    "surface": "#fbf9f4",
-                    "on-surface": "#1b1c19",
-                    "on-surface-variant": "#5a5a5a",
-                    "outline": "#747872",
-                    "inverse-surface": "#1a2a30",
-                    "green": "#22C55E",
-                },
-                fontFamily: {
-                    "headline": ["Noto Serif"],
-                    "body": ["Inter"],
-                    "label": ["Inter"]
-                },
-                borderRadius: {
-                    "DEFAULT": "0.125rem",
-                    "lg": "0.25rem",
-                    "xl": "0.5rem",
-                    "full": "0.75rem"
-                },
-            },
-        },
-    }
-    </script>
+    <link rel="stylesheet" href="utilities.css">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="favicon.png" type="image/png">
 
@@ -150,23 +105,22 @@
     <!-- ════════════════════════════════════════════════════════
          HERO
          ════════════════════════════════════════════════════════ -->
-    <section class="relative min-h-screen flex flex-col justify-center pt-32 pb-20 md:pb-28 px-6 md:px-12">
-        <div class="absolute inset-0 z-0">
-            <img src="images/hero-abstract.jpg" alt="" aria-hidden="true" class="w-full h-full object-cover opacity-50">
-            <div class="hero-gradient"></div>
-        </div>
-        <div class="relative z-10 max-w-5xl mx-auto text-center anim-fade-up">
-            <h1 class="text-5xl md:text-7xl lg:text-[5.5rem] font-serif text-on-surface leading-[1.05] mb-8 tracking-tight anim-fade-up delay-2">
+    <section class="intro">
+        <div class="spread">
+          <div class="intro-copy">
+            <h1>
                 AI gut health tracking.<br>
-                <span class="text-primary">Free. Private. Instant.</span>
+                <span>Free. Private. Instant.</span>
             </h1>
-            <p class="font-body text-lg md:text-xl text-on-surface-variant max-w-xl mx-auto mb-12 leading-relaxed tracking-wide font-light anim-fade-up delay-3">
+            <p>
                 Snap a photo. Get your gut health score and personalized insights in seconds. See how your diet, sleep, and habits shape your gut health over time. No hardware, no subscription. 100% free.
             </p>
             <a href="https://apps.apple.com/us/app/stooly-know-your-gut-health/id6760133808" class="inline-flex items-center gap-3 bg-primary text-on-primary px-10 py-4 rounded-sm font-label text-sm tracking-[0.2em] uppercase hover:bg-primary-dark transition-all duration-200 editorial-shadow anim-fade-up delay-4" target="_blank" rel="noopener">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                 Download Free on the App Store
             </a>
+          </div>
+          <img class="handset" src="images/today.webp" fetchpriority="high" width="840" height="1825" alt="Stooly dashboard with weekly log and a gut health score of 82">
         </div>
     </section>
 
@@ -176,11 +130,8 @@
          ════════════════════════════════════════════════════════ -->
     <section class="py-28 md:py-36 px-6 md:px-24 bg-surface" id="features">
         <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-7 overflow-hidden relative scroll-reveal">
-                <img src="images/woman-thinking.jpg" alt="Woman reflecting on her wellness" class="w-full h-[500px] md:h-[680px] object-cover editorial-shadow">
-                <div class="absolute bottom-4 right-4 md:bottom-6 md:right-6 w-[38%] rounded-lg overflow-hidden editorial-shadow scroll-reveal-scale">
-                    <img src="images/hero-score.jpeg" alt="Gut Health Score of 94" class="w-full block scale-[1.12] origin-top rounded-lg">
-                </div>
+            <div class="demo score">
+                <img class="handset" src="images/result.webp" loading="lazy" alt="Stooly scan results">
             </div>
             <div class="md:col-span-4 md:col-start-9 scroll-reveal">
                 <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">The Score</span>
@@ -201,7 +152,7 @@
     <!-- ════════════════════════════════════════════════════════
          TRENDS — Reversed Asymmetric Grid
          ════════════════════════════════════════════════════════ -->
-    <section class="py-28 md:py-36 px-6 md:px-24 bg-surface-container-low">
+    <section class="py-28 md:py-36 px-6 md:px-24 bg-surface-container-low" id="trends">
         <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
             <div class="md:col-span-4 md:order-1 order-2 scroll-reveal">
                 <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">The Rhythm</span>
@@ -228,8 +179,8 @@
                     </div>
                 </div>
             </div>
-            <div class="md:col-span-7 md:col-start-6 md:order-2 order-1 overflow-hidden scroll-reveal">
-                <img src="images/outdoor-fitness.jpg" alt="Active lifestyle and wellness" class="w-full h-[500px] md:h-[680px] object-cover editorial-shadow">
+            <div class="demo rhythm md:order-2">
+                <img class="handset" src="images/trends.webp" loading="lazy" alt="Stooly trends and weekly insights">
             </div>
         </div>
     </section>

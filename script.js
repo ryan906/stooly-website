@@ -1,87 +1,26 @@
-// ── Navigation scroll behavior ───────────────────────────────
-const nav = document.getElementById('nav');
-
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 80) {
-        nav.classList.add('nav-scrolled');
-    } else {
-        nav.classList.remove('nav-scrolled');
-    }
-}, { passive: true });
-
-// ── Mobile menu toggle ──────────────────────────────────────
 const mobileToggle = document.getElementById('mobileToggle');
 const mobileMenu = document.getElementById('mobileMenu');
-
-mobileToggle.addEventListener('click', () => {
-    mobileToggle.classList.toggle('active');
-    mobileMenu.classList.toggle('active');
-    document.body.classList.toggle('overflow-hidden');
-});
-
-// Close button inside mobile menu
 const mobileClose = document.getElementById('mobileClose');
-if (mobileClose) {
-    mobileClose.addEventListener('click', () => {
-        mobileToggle.classList.remove('active');
-        mobileMenu.classList.remove('active');
-        document.body.classList.remove('overflow-hidden');
-    });
+
+function setMenu(open) {
+    mobileToggle.setAttribute('aria-expanded', String(open));
+    mobileMenu.classList.toggle('active', open);
+    document.body.classList.toggle('overflow-hidden', open);
+    if (open) mobileClose.focus();
+    else mobileToggle.focus({ preventScroll: true });
 }
 
-mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        mobileToggle.classList.remove('active');
-        mobileMenu.classList.remove('active');
-        document.body.classList.remove('overflow-hidden');
-    });
+mobileToggle.setAttribute('aria-controls', mobileMenu.id);
+mobileToggle.setAttribute('aria-expanded', 'false');
+mobileToggle.addEventListener('click', () => setMenu(true));
+mobileMenu.addEventListener('click', event => {
+    if (event.target.closest('a, button') || event.target.parentElement === mobileMenu) setMenu(false);
 });
-
-// Close menu when tapping the background (not a link)
-mobileMenu.addEventListener('click', (e) => {
-    if (e.target === mobileMenu) {
-        mobileToggle.classList.remove('active');
-        mobileMenu.classList.remove('active');
-        document.body.classList.remove('overflow-hidden');
-    }
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileMenu.classList.contains('active')) setMenu(false);
 });
-
-// ── Scroll reveal ────────────────────────────────────────────
-const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('revealed');
-            revealObserver.unobserve(entry.target);
-        }
-    });
-}, {
-    threshold: 0.1,
-    rootMargin: '0px 0px -60px 0px'
-});
-
-document.querySelectorAll('.scroll-reveal, .scroll-reveal-scale').forEach(el => {
-    revealObserver.observe(el);
-});
-
-// ── Hero load animation ─────────────────────────────────────
-window.addEventListener('load', () => {
-    document.body.classList.add('loaded');
-});
-
-// ── Smooth scroll for anchor links ──────────────────────────
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            const navHeight = nav.offsetHeight;
-            const targetPosition = target.getBoundingClientRect().top + window.scrollY - navHeight - 20;
-            window.scrollTo({
-                top: targetPosition,
-                behavior: 'smooth'
-            });
-        }
-    });
+matchMedia('(min-width: 768px)').addEventListener('change', () => {
+    if (mobileMenu.classList.contains('active')) setMenu(false);
 });
 
 // ── FAQ Accordion ───────────────────────────────────────────
