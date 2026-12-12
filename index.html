@@ -24,9 +24,9 @@
     <meta name="twitter:description" content="Keep a stool diary on your iPhone with photo scans or manual entries. Follow your gut health score over time and share your history with your doctor.">
     <meta name="twitter:image" content="https://stooly.app/og-card-v7.png">
     <!-- Fonts -->
-    <link rel="stylesheet" href="utilities.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="utilities.css?v=f87e2358ba">
+    <link rel="stylesheet" href="style.css?v=52dcccac17">
+    <link rel="icon" href="favicon.png?v=23fdb9b03c" type="image/png">
 
     <!-- FAQ Schema -->
     <script type="application/ld+json">
@@ -71,7 +71,7 @@
     <nav class="fixed top-0 w-full z-50 transition-all duration-300" id="nav">
         <div class="flex justify-between items-center px-6 md:px-12 py-5 max-w-[1440px] mx-auto w-full">
             <a href="/" class="flex items-center gap-3">
-                <img src="logo.png" alt="Stooly" class="h-7 w-auto">
+                <img src="logo.png?v=b201d0af0e" alt="Stooly" class="h-7 w-auto">
                 <span class="font-serif text-xl font-bold text-on-surface tracking-[0.15em] uppercase">Stooly</span>
             </a>
             <div class="hidden md:flex space-x-10 items-center">
@@ -125,7 +125,11 @@
                         <button aria-pressed="false">Scan result</button>
                         <button aria-pressed="false">Trends</button>
                     </div>
-                    <p aria-live="polite">Alex scored 82 today. The weekly average is up 8 points.</p>
+                    <p class="captions" aria-live="polite" aria-atomic="true">
+                        <span>Alex scored 82 today. The weekly average is up 8 points.</span>
+                        <span aria-hidden="true">This scan shows Type 4 on the Bristol Stool Scale. The entry also records the color and texture.</span>
+                        <span aria-hidden="true">The 30-day chart shows how Alex’s score changed from one day to the next.</span>
+                    </p>
                 </figcaption>
             </figure>
         </div>
@@ -169,7 +173,7 @@
                             <th class="text-left font-label text-xs tracking-[0.15em] uppercase text-on-surface/40 py-5 pr-6 min-w-[160px]">Feature</th>
                             <th class="text-center font-label text-xs tracking-[0.15em] uppercase py-5 px-4 stooly-col">
                                 <span class="flex items-center justify-center gap-2">
-                                    <img src="logo.png" alt="" class="h-4 w-auto">
+                                    <img src="logo.png?v=b201d0af0e" alt="" class="h-4 w-auto">
                                     <span class="text-primary font-semibold">Stooly</span>
                                 </span>
                             </th>
@@ -348,7 +352,7 @@
     <footer class="w-full pt-24 pb-12 bg-surface border-t border-on-surface/5">
         <div class="flex flex-col items-center justify-center px-6 md:px-12 text-center w-full max-w-[1440px] mx-auto">
             <div class="flex items-center gap-3 mb-4">
-                <img src="logo.png" alt="Stooly" class="h-8 w-auto">
+                <img src="logo.png?v=b201d0af0e" alt="Stooly" class="h-8 w-auto">
                 <span class="font-serif text-3xl italic text-on-surface">Stooly</span>
             </div>
             <p class="text-on-surface/40 text-sm font-light mb-10 max-w-md">A stool diary and gut health tracker for iPhone.</p>
@@ -369,6 +373,6 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=769b876ffe"></script>
 </body>
 </html>

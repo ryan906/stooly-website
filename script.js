@@ -29,15 +29,6 @@ document.querySelectorAll('.faq-question').forEach(button => {
         const item = button.closest('.faq-item');
         const isOpen = item.classList.contains('open');
 
-        // Close all other items
-        document.querySelectorAll('.faq-item.open').forEach(openItem => {
-            if (openItem !== item) {
-                openItem.classList.remove('open');
-                openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
-            }
-        });
-
-        // Toggle current
         item.classList.toggle('open');
         button.setAttribute('aria-expanded', !isOpen);
     });
@@ -45,17 +36,13 @@ document.querySelectorAll('.faq-question').forEach(button => {
 
 const previews = document.querySelectorAll('.viewer button');
 const screens = document.querySelectorAll('.screens img');
-const descriptions = [
-    document.querySelector('.viewer p')?.textContent,
-    'This scan shows Type 4 on the Bristol Stool Scale. The entry also records the color and texture.',
-    'The 30-day chart shows how Alex’s score changed from one day to the next.'
-];
+const descriptions = document.querySelectorAll('.captions span');
 
 function showScreen(index) {
     previews.forEach((button, i) => {
         button.setAttribute('aria-pressed', String(i === index));
         screens[i].hidden = i !== index;
+        descriptions[i].setAttribute('aria-hidden', String(i !== index));
     });
-    document.querySelector('.viewer p').textContent = descriptions[index];
 }
 previews.forEach((button, index) => button.addEventListener('click', () => showScreen(index)));
