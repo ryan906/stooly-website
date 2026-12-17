@@ -244,3 +244,11 @@ footer p+p{margin-top:10px}
 #compare svg{vertical-align:top}
 @media(min-width:768px) and (max-width:980px){#compare{padding:68px 5%}}
 @media(max-width:767px){#compare th span{gap:2px}}
+
+.product .device{width:min(23vw,252px)}
+.product .intro{max-width:500px}
+@media(max-width:720px){
+ .product .device{width:min(59vw,236px);margin:42px auto 12px}
+ .product .intro{margin-inline:auto}
+}
+@media(max-width:1180px){.footlinks .brand{width:100%}}
