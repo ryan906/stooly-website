@@ -1,24 +1,40 @@
-const steps = document.querySelectorAll('.steps button');
-const previews = document.querySelectorAll('#demo-preview > div');
-steps.forEach((step, index) => step.addEventListener('click', () => {
-  steps.forEach((item, i) => {
-    item.setAttribute('aria-pressed', String(i === index));
-    previews[i].hidden = i !== index;
-  });
-  if (matchMedia('(max-width:700px)').matches && previews[index].getBoundingClientRect().top > innerHeight * 0.55) {
-    previews[index].scrollIntoView({block:'center'});
+const menu = document.querySelector('.menu');
+document.addEventListener('click', event => {
+  if (menu.open && !event.target.closest('.menu summary')) menu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.open) {
+    menu.open = false;
+    menu.querySelector('summary').focus();
   }
-}));
-const forms = document.querySelectorAll('.forms a');
-const details = document.querySelectorAll('.detail');
-function choose(index) {
-  details.forEach((detail, i) => {
-    detail.hidden = i !== index;
-    forms[i].setAttribute('aria-current', String(i === index));
-  });
+});
+
+const steps = [...document.querySelectorAll('.steps button')];
+function showFeature(selected) {
+  for (const button of steps) {
+    const active = selected === button;
+    button.setAttribute('aria-pressed', String(active));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+  }
 }
-choose(3);
-forms.forEach((form, index) => form.addEventListener('click', event => {
-  event.preventDefault();
-  choose(index);
-}));
+if (steps.length) {
+  showFeature(steps[0]);
+  document.querySelector('.showcase').classList.add('enhanced');
+  steps.forEach(button => button.addEventListener('click', () => showFeature(button)));
+}
+
+const types = [...document.querySelectorAll('.forms a')];
+function choose(selected) {
+  for (const type of types) {
+    const active = type === selected;
+    type.setAttribute('aria-current', String(active));
+    document.getElementById(type.hash.slice(1)).hidden = !active;
+  }
+}
+if (types.length) {
+  choose(types.find(type => type.hash === location.hash) || types[3]);
+  types.forEach(type => type.addEventListener('click', event => {
+    event.preventDefault();
+    choose(type);
+  }));
+}
